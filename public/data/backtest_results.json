@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T02:28:54.687853+00:00",
+  "generated_at": "2026-11-30T02:52:19.175838+00:00",
   "autocorrelation": {
     "lag_1": 0.959,
     "lag_5": 0.8538,
@@ -23,7 +23,7 @@
         "count": 674,
         "mean_return": 0.4679,
         "median_return": 0.714,
-        "std": 4.5806,
+        "std": 4.5805,
         "hit_rate": 56.2,
         "t_statistic": 2.652
       },
@@ -52,7 +52,7 @@
         "count": 1376,
         "mean_return": 0.0417,
         "median_return": 0.0607,
-        "std": 0.6248,
+        "std": 0.6247,
         "hit_rate": 55.0,
         "t_statistic": 2.475
       },
@@ -62,7 +62,7 @@
         "median_return": 0.2712,
         "std": 1.3171,
         "hit_rate": 59.4,
-        "t_statistic": 5.802
+        "t_statistic": 5.803
       },
       "20d": {
         "count": 1376,

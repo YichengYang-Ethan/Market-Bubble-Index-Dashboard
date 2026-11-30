@@ -1,6 +1,6 @@
 {
   "model_version": "4.1",
-  "calibration_date": "2026-11-29",
+  "calibration_date": "2026-11-30",
   "data_points": 6768,
   "train_test_split": "purged_wfcv_5fold",
   "actual_folds_used": {
@@ -57,48 +57,48 @@
       "n_events": 4901,
       "base_rate": 0.7251,
       "weights": {
-        "risk_ema_20d": -0.068786,
-        "ind_qqq_deviation": -0.11231,
-        "ind_credit_spread": 0.174583,
-        "ind_yield_curve": 0.031786,
-        "ind_vix_level": -0.283316,
-        "vix_x_credit": -0.212755,
-        "ind_vix_level_change_5d": 0.085362,
-        "score_velocity": 0.004424
+        "risk_ema_20d": -0.06881,
+        "ind_qqq_deviation": -0.112319,
+        "ind_credit_spread": 0.174593,
+        "ind_yield_curve": 0.031783,
+        "ind_vix_level": -0.283336,
+        "vix_x_credit": -0.212735,
+        "ind_vix_level_change_5d": 0.085365,
+        "score_velocity": 0.00442
       },
-      "intercept": 1.011793,
+      "intercept": 1.011795,
       "scaler_mean": {
-        "risk_ema_20d": 53.121527,
-        "ind_qqq_deviation": 51.447108,
-        "ind_credit_spread": 70.722163,
+        "risk_ema_20d": 53.121513,
+        "ind_qqq_deviation": 51.447182,
+        "ind_credit_spread": 70.72203,
         "ind_yield_curve": 47.301983,
         "ind_vix_level": 56.212827,
-        "vix_x_credit": 40.749747,
+        "vix_x_credit": 40.749607,
         "ind_vix_level_change_5d": 0.00145,
-        "score_velocity": 0.059203
+        "score_velocity": 0.059201
       },
       "scaler_std": {
-        "risk_ema_20d": 8.624391,
-        "ind_qqq_deviation": 27.644488,
-        "ind_credit_spread": 24.970855,
+        "risk_ema_20d": 8.624393,
+        "ind_qqq_deviation": 27.644502,
+        "ind_credit_spread": 24.970851,
         "ind_yield_curve": 31.695868,
         "ind_vix_level": 29.297631,
-        "vix_x_credit": 23.785587,
+        "vix_x_credit": 23.785402,
         "ind_vix_level_change_5d": 17.544767,
-        "score_velocity": 9.178415
+        "score_velocity": 9.178438
       },
       "auc_train": 0.6175,
-      "auc_test": 0.4125,
+      "auc_test": 0.4126,
       "brier_train": 0.1927,
-      "bss_test": -0.799,
+      "bss_test": -0.7989,
       "cv_metrics": {
         "method": "purged_walk_forward_5fold",
         "purge_days": 120,
         "embargo_days": 20,
-        "auc_mean": 0.4125,
+        "auc_mean": 0.4126,
         "auc_std": 0.1802,
-        "bss_mean": -0.799,
-        "bss_std": 0.5225,
+        "bss_mean": -0.7989,
+        "bss_std": 0.5224,
         "ece_mean": 0.3024,
         "ece_std": 0.1203,
         "per_fold": [
@@ -123,9 +123,9 @@
             "n_test": 758,
             "base_rate_train": 0.772,
             "base_rate_test": 0.3259,
-            "auc": 0.2585,
+            "auc": 0.2586,
             "brier": 0.5378,
-            "bss": -1.4483,
+            "bss": -1.4481,
             "ece": 0.469
           },
           {
@@ -136,9 +136,9 @@
             "n_test": 758,
             "base_rate_train": 0.6771,
             "base_rate_test": 0.5435,
-            "auc": 0.2164,
-            "brier": 0.4522,
-            "bss": -0.8228,
+            "auc": 0.2163,
+            "brier": 0.4521,
+            "bss": -0.8222,
             "ece": 0.3956
           },
           {
@@ -162,9 +162,9 @@
             "n_test": 758,
             "base_rate_train": 0.6895,
             "base_rate_test": 0.847,
-            "auc": 0.6175,
+            "auc": 0.6177,
             "brier": 0.1763,
-            "bss": -0.3598,
+            "bss": -0.3601,
             "ece": 0.2039
           }
         ]
@@ -183,17 +183,17 @@
       "n_events": 1781,
       "base_rate": 0.2635,
       "weights": {
-        "risk_ema_20d": -0.323849,
-        "score_std_20d": 0.133485
+        "risk_ema_20d": -0.323855,
+        "score_std_20d": 0.133478
       },
-      "intercept": -1.052874,
+      "intercept": -1.052875,
       "scaler_mean": {
-        "risk_ema_20d": 53.121527,
-        "score_std_20d": 6.585723
+        "risk_ema_20d": 53.121513,
+        "score_std_20d": 6.585743
       },
       "scaler_std": {
-        "risk_ema_20d": 8.624391,
-        "score_std_20d": 2.786165
+        "risk_ema_20d": 8.624393,
+        "score_std_20d": 2.786145
       },
       "auc_train": 0.6012,
       "auc_test": 0.3093,
