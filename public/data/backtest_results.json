@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-30T02:52:19.175838+00:00",
+  "generated_at": "2026-12-01T10:05:15.334303+00:00",
   "autocorrelation": {
     "lag_1": 0.959,
     "lag_5": 0.8538,
     "lag_10": 0.7587,
-    "lag_20": 0.5912
+    "lag_20": 0.5913
   },
   "buy_signal_threshold": 30,
   "sell_signal_threshold": 70,
@@ -20,12 +20,12 @@
         "t_statistic": 1.34
       },
       "5d": {
-        "count": 674,
-        "mean_return": 0.4679,
-        "median_return": 0.714,
-        "std": 4.5805,
-        "hit_rate": 56.2,
-        "t_statistic": 2.652
+        "count": 675,
+        "mean_return": 0.4764,
+        "median_return": 0.7354,
+        "std": 4.5825,
+        "hit_rate": 56.3,
+        "t_statistic": 2.701
       },
       "20d": {
         "count": 673,
@@ -52,7 +52,7 @@
         "count": 1376,
         "mean_return": 0.0417,
         "median_return": 0.0607,
-        "std": 0.6247,
+        "std": 0.6248,
         "hit_rate": 55.0,
         "t_statistic": 2.475
       },
@@ -62,7 +62,7 @@
         "median_return": 0.2712,
         "std": 1.3171,
         "hit_rate": 59.4,
-        "t_statistic": 5.803
+        "t_statistic": 5.802
       },
       "20d": {
         "count": 1376,
